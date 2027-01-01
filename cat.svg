@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Hi, I'm Arlinda. A cat pops in and out of a cardboard box.">
+<style>
+text { font-family: 'Trebuchet MS', Verdana, sans-serif; }
+.cat { animation: pop 8s ease-in-out infinite; }
+.closed { animation: closed 8s infinite; }
+.open { animation: open 8s infinite; }
+.star { animation: twinkle 3s ease-in-out infinite; }
+.b { animation-delay: -1s; }
+.c { animation-delay: -2s; }
+.eyes { animation: blink 4s infinite; transform-origin: 630px 142px; }
+@keyframes pop { 0%, 38% { transform: translateY(130px); } 46%, 88% { transform: translateY(0); } 96%, 100% { transform: translateY(130px); } }
+@keyframes closed { 0%, 38% { opacity: 1; } 43%, 92% { opacity: 0; } 97%, 100% { opacity: 1; } }
+@keyframes open { 0%, 43% { opacity: 0; } 48%, 87% { opacity: 1; } 92%, 100% { opacity: 0; } }
+@keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+@keyframes blink { 0%, 62%, 68%, 100% { transform: scaleY(1); } 65% { transform: scaleY(0.1); } }
+@media (prefers-reduced-motion: reduce) { .cat, .open, .closed, .star, .eyes { animation: none; } .closed { opacity: 0; } }
+</style>
+<defs><clipPath id="above"><rect x="500" y="0" width="270" height="200"/></clipPath></defs>
+<rect width="800" height="300" rx="20" fill="#2b1b4d"/>
+<g fill="#ffe08a">
+<circle class="star" cx="70" cy="45" r="3"/>
+<circle class="star b" cx="250" cy="35" r="2"/>
+<circle class="star c" cx="430" cy="60" r="3"/>
+<circle class="star b" cx="520" cy="40" r="2"/>
+<circle class="star" cx="745" cy="70" r="3"/>
+<circle class="star c" cx="400" cy="255" r="2"/>
+<circle class="star b" cx="120" cy="262" r="3"/>
+</g>
+<text x="50" y="130" font-size="44" font-weight="700" fill="#ffffff">Hi, I'm Arlinda</text>
+<text class="closed" x="50" y="180" font-size="22" fill="#ffb3d1">Is there a cat in this box?</text>
+<text class="open" x="50" y="180" font-size="22" fill="#9ff0d0">Yes. It would like snacks.</text>
+<path d="M550 200 L710 200 L695 182 L565 182 Z" fill="#7a4a26"/>
+<g clip-path="url(#above)">
+<g class="cat">
+<path d="M586 128 L590 82 L618 104 Z M674 128 L670 82 L642 104 Z" fill="#ff9f45"/>
+<path d="M593 112 L596 94 L608 105 Z M667 112 L664 94 L652 105 Z" fill="#ffc9d6"/>
+<ellipse cx="630" cy="146" rx="50" ry="44" fill="#ff9f45"/>
+<rect x="592" y="165" width="76" height="60" fill="#ff9f45"/>
+<path d="M630 103 V118 M617 105 V116 M643 105 V116" stroke="#d9742a" stroke-width="5" stroke-linecap="round"/>
+<g class="eyes"><circle cx="611" cy="142" r="9" fill="#22143d"/><circle cx="649" cy="142" r="9" fill="#22143d"/><circle cx="614" cy="139" r="3" fill="#ffffff"/><circle cx="652" cy="139" r="3" fill="#ffffff"/></g>
+<path d="M625 155 H635 L630 161 Z" fill="#e8557f"/>
+<path d="M630 161 Q622 172 614 165 M630 161 Q638 172 646 165" fill="none" stroke="#22143d" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M596 156 L562 150 M596 163 L562 167 M664 156 L698 150 M664 163 L698 167" stroke="#ffe3c7" stroke-width="2" stroke-linecap="round"/>
+</g>
+</g>
+<rect x="550" y="198" width="160" height="76" rx="4" fill="#c98b54"/>
+<path d="M550 199 L522 220 L530 228 L558 208 Z M710 199 L738 220 L730 228 L702 208 Z" fill="#dea770"/>
+<text x="630" y="246" font-size="22" font-weight="700" text-anchor="middle" fill="#6b3f1d">CAT? 50/50</text>
+</svg>
