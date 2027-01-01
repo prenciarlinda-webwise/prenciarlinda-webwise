@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**prenciarlinda-webwise/prenciarlinda-webwise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Arlinda Prenci
+**Team Leader | Django, React, DevOps**
 
-Here are some ideas to get you started:
+<img src="https://skillicons.dev/icons?i=python,django,react,vite,nextjs,postgres,redis,docker,nginx" alt="Tech stack" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+### What I work on
+- Medical platforms: Django/DRF, Celery, PostgreSQL
+- Web and SEO products: Next.js, React
+- MSc in Quantum Information Technology, thesis on post-quantum cryptographic migration
+
+### Contact
+[![Website](https://img.shields.io/badge/Website-0A66C2?style=for-the-badge)](https://websiteandseoagency.com)
