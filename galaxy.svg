@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" role="img" aria-label="Arlinda, written in script across a rose-coloured galaxy, with a pink planet whose ring is a tied ribbon and a constellation shaped like a bow.">
+<style>
+.tw{animation:tw 5s ease-in-out infinite alternate}
+.u{animation-delay:-2s}
+.v{animation-delay:-3.7s}
+.bow{stroke-dasharray:1;animation:draw 16s ease-in-out infinite}
+.planet{animation:bob 9s ease-in-out infinite alternate}
+.comet{animation:fall 14s ease-in 3s infinite backwards}
+@keyframes tw{from{opacity:.25}to{opacity:1}}
+@keyframes draw{0%{stroke-dashoffset:1}35%,88%{stroke-dashoffset:0;opacity:1}97%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:1;opacity:0}}
+@keyframes bob{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
+@keyframes fall{0%{transform:translate(0,0);opacity:0}1%{opacity:1}9%,100%{transform:translate(-420px,190px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.tw,.bow,.planet,.comet{animation:none}.comet{opacity:0}}
+</style>
+<defs>
+<clipPath id="card"><rect width="840" height="380" rx="20"/></clipPath>
+<filter id="rose" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".005 .011" numOctaves="6" seed="8"/><feColorMatrix values="0 0 0 0 .86 0 0 0 0 .42 0 0 0 0 .56 4.2 0 0 0 -1.6"/></filter>
+<filter id="peach" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".009 .018" numOctaves="6" seed="21"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 .79 0 0 0 0 .68 0 5 0 0 -2.5"/></filter>
+<filter id="dust" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".38" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 .93 0 0 0 0 .9 13 0 0 0 -9.7"/></filter>
+<filter id="soft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
+<radialGradient id="fade"><stop offset=".1" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+<mask id="band"><ellipse cx="420" cy="190" rx="560" ry="165" fill="url(#fade)" transform="rotate(-20 420 190)"/></mask>
+<radialGradient id="ball" cx=".34" cy=".3" r=".8"><stop stop-color="#ffe1d6"/><stop offset=".45" stop-color="#ee9fae"/><stop offset="1" stop-color="#7d3560"/></radialGradient>
+<linearGradient id="tail"><stop stop-color="#fff3ea"/><stop offset="1" stop-color="#fff3ea" stop-opacity="0"/></linearGradient>
+<clipPath id="disc"><circle r="52"/></clipPath>
+<path id="s" d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10"/>
+<path id="n" transform="translate(251.6 258.1) scale(0.2820)" d="M124 55q-47 0-79-27Q12-2 12-48q0-43 31-74 31-30 74-30 30 0 53 17 25 19 25 49 0 29-19 46-19 16-48 16-20 0-26-4v-1q1-2 3-2h1q2 2 7 2l13 1q27 0 43-16t16-43-18-44q-19-16-45-16-41 0-68 27-26 26-26 67 0 45 29 71 28 25 74 25 99 0 209-147 84-113 132-141l-105-35-22-6-23-1q-39 0-71 20-37 24-37 61 0 17 8 33 17 36 65 36h8l7-1q22-3 39-20 20-19 20-39 0-15-13-22v-2l1-1 1 1h2q16 8 16 27 0 21-18 39-16 16-38 22-13 3-29 3-35 0-59-22-25-23-25-58 0-44 35-70 32-25 77-25h5l6 1q59 5 130 40l12 6 16 9q23-18 57-18l13 1 12 5q14 7 14 21 0 23-25 23-7 0-17-3l-12-4-11 16-11 18q-8 14-29 64-8 20-17 35-8 15-18 26-41 44-93 65l2-1h13l19 1 16 3 35 7q9 0 9-7l-1-5-1-4v-2h2q4 5 4 12 0 19-25 19l-11-1-13-4-23-9q-9-4-18-5h-20V2q29-21 54-49 18-20 43-61l6-10h-76q-28 40-52 69-25 30-45 47-64 57-137 57m419-276q25 0 25-19 0-11-9-17-8-6-19-6-31 0-56 16l16 8 16 8 21-22 1 1q0 3-14 25 9 6 19 6m-181 98h75q32-52 75-105l-35-15q-12 8-28 22-16 13-34 33-31 34-53 65M554 2q-30 0-30-26 0-21 17-48 5-10 30-43 17-22 17-31 0-8-14-8h-21l-18 1-5 19-7 22-8 19q-5 12-13 25l-3 2v-1l2-6 9-18 9-22 7-24 4-16q-12-8-12-23 0-17 12-17 9 0 9 16l-1 8-3 12 22-1 30-1q25 0 25 16t-39 68l-19 28q-10 16-10 32 0 5 2 9t8 4q22 0 48-26 13-13 24-28t20-34l3-4 1 2-1 5q-9 18-21 34t-26 31Q577 2 554 2m122 2q-41 0-41-53 0-32 14-75l14-37 16-34 22-36 25-33q37-46 64-46 11 0 11 10 0 14-12 43-38 96-125 174-8 32-8 51 0 32 20 32 7 0 14-3 6-2 11-6 14-10 23-24 10-14 17-28l12-24 3-2q2 1 1 4l-22 43q-12 22-31 35-13 9-28 9m-10-92q10-8 21-21l23-28q13-16 26-36 13-19 26-42 35-59 35-83 0-8-6-8-18 0-66 79l-22 44-22 50zm164-102q-16 0-16-15 0-17 16-17t16 15q0 17-16 17M771 5q-33 0-33-36 0-27 16-56l37-74h2q1 2 6 2 9 0 25-11l1 1-43 82q-26 51-26 71 0 9 5 13 5 3 11 3 7 0 14-3l12-6q13-11 22-25 10-13 17-27l12-24 3-2q2 1 1 4l-22 43q-12 22-31 35l-14 7q-7 3-15 3m35 12v-1q18-39 46-108l11-28 14-40h1q5 4 9 4 12 0 23-21l-22 54-18 43-7 17q57-102 91-102 8 0 14 5t6 13q0 21-29 69-28 48-28 65 0 7 5 10 5 4 12 4t14-3 13-7q13-10 23-24l16-28 13-24q1-2 3-2v4l-22 43q-12 22-30 35l-15 7q-7 3-16 3-14 0-23-7-8-8-8-23 0-27 25-68 25-42 25-53 0-9-9-9h-3q-11 0-30 25-19 26-46 75l-14 25-14 32h-1q-6-3-10-3-7 0-11 8-4 9-8 10m228-14q-18 0-25-15-8-15-8-33 0-19 6-32 7-19 20-38 14-19 33-33 19-13 41-13 25 0 25 29 0 15-6 31l82-160h1q2 2 7 2 10 0 25-11l1 1-75 143q-44 84-44 110 0 13 11 13 6 0 15-4 8-5 18-15 12-14 20-27 9-13 21-35 1-2 3-2 3 0 0 5-9 17-20 33-10 17-24 32-18 18-34 18-12 0-21-7-8-7-8-24 0-16 6-36-35 68-70 68m4-5q13 0 32-20 18-20 38-58l5-13q4-8 6-19 3-11 3-20 0-10-4-17-4-6-14-6-9 0-20 6-11 7-22 23-19 26-28 50l-3 11-5 20-2 21q0 9 3 16 3 6 11 6m278 4q-26 0-26-36 0-14 5-32-35 67-70 67-16 0-25-16-7-13-7-32 0-15 5-32 8-30 36-56 30-28 58-28 25 0 25 30 0 13-6 31l31-60h1q2 2 7 2 10 0 25-12l1 1-42 83q-26 50-26 75 0 10 9 10 6 0 15-4 8-5 18-15 12-14 20-27 9-13 21-35 1-2 3-2 3 0 0 5-9 17-20 33-10 17-24 32-18 18-34 18m-89-4q28 0 72-79 14-25 14-51 0-27-17-27-19 0-43 32l-17 25-10 24q-11 30-11 54 0 22 12 22"/>
+</defs>
+<g clip-path="url(#card)">
+<rect width="840" height="380" fill="#12132f"/>
+<g mask="url(#band)"><rect width="840" height="380" filter="url(#rose)"/><rect width="840" height="380" filter="url(#peach)" opacity=".75"/></g>
+<rect width="840" height="380" filter="url(#dust)"/>
+<g fill="#fff3ea">
+<use class="tw" href="#s" x="60" y="62"/><use class="tw u" href="#s" x="300" y="48"/><use class="tw v" href="#s" x="785" y="226"/>
+<g transform="translate(520 330) scale(.7)"><use class="tw v" href="#s"/></g><g transform="translate(232 120) scale(.55)"><use class="tw" href="#s"/></g><g transform="translate(470 78) scale(.6)"><use class="tw u" href="#s"/></g><g transform="translate(700 318) scale(1.3)"><use class="tw u" href="#s"/></g>
+</g>
+<g class="comet"><path d="M640 20L760-34" stroke="url(#tail)" stroke-width="2.5" stroke-linecap="round"/></g>
+<g transform="translate(700 92) rotate(8)"><path class="bow" pathLength="1" d="M0 0L-34-26L-70-32L-78 4L-40 16L0 0L32-28L68-36L80 0L42 15L0 0L-26 58M0 0L30 54" fill="none" stroke="#ffd9cf" stroke-width="1.2"/><g fill="#fff3ea"><circle cx="0" cy="0" r="3.6"/><circle cx="-34" cy="-26" r="1.9"/><circle cx="-70" cy="-32" r="2.6"/><circle cx="-78" cy="4" r="2.6"/><circle cx="-40" cy="16" r="1.9"/><circle cx="32" cy="-28" r="1.9"/><circle cx="68" cy="-36" r="2.6"/><circle cx="80" cy="0" r="1.9"/><circle cx="42" cy="15" r="1.9"/><circle cx="-26" cy="58" r="1.9"/><circle cx="30" cy="54" r="1.9"/></g></g>
+<g class="planet"><g transform="translate(140 262) rotate(-16)">
+<path d="M-94 0A94 24 0 0 1 94 0" fill="none" stroke="#c9788f" stroke-width="9"/>
+<circle r="52" fill="url(#ball)"/>
+<g clip-path="url(#disc)" fill="none" stroke="#fff3ea" stroke-opacity=".28"><path d="M-60-26Q0-12 60-28" stroke-width="7"/><path d="M-60-8Q0 8 60-10" stroke-width="3"/><path d="M-60 30Q0 46 60 28" stroke-width="9"/></g>
+<path d="M-94 0A94 24 0 0 0 94 0" fill="none" stroke="#ffd9cf" stroke-width="9"/>
+<g transform="translate(30 23) rotate(-6)"><path d="M0 0Q-10 14-20 34L-11 31L-6 39Q2 18 0 0Q6 16 18 32L19 23L28 24Q12 12 0 0" fill="#f3b3bd"/><path d="M0 0Q-32-26-36-4Q-34 16 0 0Q32-24 36-2Q32 18 0 0" fill="#ffd9cf"/><path d="M-5-1Q-20-8-28-4M5-1Q20-7 28-2" fill="none" stroke="#c9788f" stroke-width="1.6" stroke-linecap="round"/><ellipse rx="6.5" ry="7.5" fill="#f3b3bd"/></g>
+</g></g>
+<use href="#n" fill="#12132f" filter="url(#soft)"/>
+<use href="#n" fill="#fff3ea"/>
+</g>
+</svg>
