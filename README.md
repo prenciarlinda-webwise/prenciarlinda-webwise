@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="./garden.svg" alt="Arlinda, written in vine lettering above a small garden. A snail wearing a ribbon bow is crossing it." width="100%" />
+<img src="./galaxy.svg" alt="Arlinda, written in script across a rose-coloured galaxy, with a pink planet whose ring is a tied ribbon and a constellation shaped like a bow." width="100%" />
 
 <br>
 
-The snail is called Duchess. She takes two minutes to cross the garden and will not be rushed.
+The constellation in the corner is the Bow. It is not in any star atlas. I put it there.
 
-I make things with Django and React, and I studied quantum information,<br>so I am quite comfortable not knowing where she is until I look.
+I make things with Django and React, and I studied quantum information,<br>which is all of this, only much smaller.
 
 <details>
-<summary><i>leave her a strawberry</i></summary>
+<summary><i>make a wish</i></summary>
 <br>
 
-She has seen it. She should reach it by Thursday.
+Received. Light takes a while to get there and back, so please be patient.
 
 </details>
 
